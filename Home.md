@@ -1,1 +1,3 @@
-Welcome to the softwareEngineering_teamDelta wiki!
+# Hello
+
+Welcome to our Ants Game of Life
